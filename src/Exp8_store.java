@@ -23,6 +23,6 @@ public class Exp8_store {
         //インスタントの生成3
         Exp8_food newProduct = new Exp8_food(); 
         System.out.println("品名：" + newProduct.name + "  値段：" + newProduct.value 
-        		+ "  カロリー：" + plane.calorie); 
+        		+ "  カロリー：" + plane.calorie);
     }
 }
